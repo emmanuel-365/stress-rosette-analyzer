@@ -1,4 +1,4 @@
-# 2D Stress & Strain Rosette Analyzer (EMT 5203)
+# 2D Stress & Strain Rosette Analyzer 
 
 An interactive, single-file web application for **2D plane stress transformation**, **Mohr's circle visualization**, and **strain rosette analysis** (rectangular and delta)
 
