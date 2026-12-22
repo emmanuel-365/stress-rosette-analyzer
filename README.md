@@ -1,6 +1,6 @@
 # 2D Stress & Strain Rosette Analyzer (EMT 5203)
 
-An interactive, single-file web application for **2D plane stress transformation**, **Mohr's circle visualization**, and **strain rosette analysis** (rectangular and delta), built for **EMT 5203 Experimental Stress Analysis** at Dedan Kimathi University of Technology (2026/2027).
+An interactive, single-file web application for **2D plane stress transformation**, **Mohr's circle visualization**, and **strain rosette analysis** (rectangular and delta)
 
 ## Features
 
@@ -101,10 +101,3 @@ Inputs: $\varepsilon_a = 400\,\mu\varepsilon$, $\varepsilon_b = 250\,\mu\varepsi
 | $\sigma_1$ (MPa) | 34.69 | 34.69 |
 | $\sigma_2$ (MPa) | 0.13 | 0.13 |
 
-## Deployment to GitHub Pages
-
-1. Create a new **public** GitHub repository (e.g., `emt5203-stress-rosette-analyzer`).
-2. Upload `index.html` and `README.md` to the repository root (no build tools or dependencies required).
-3. Go to **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
-5. After 1–2 minutes, GitHub Pages will publish your live app at `https://<your-username>.github.io/<repo-name>/`.
