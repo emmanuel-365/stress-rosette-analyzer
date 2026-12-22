@@ -24,7 +24,7 @@ An interactive, single-file web application for **2D plane stress transformation
 
 $$\sigma_{\text{avg}} = \frac{\sigma_x + \sigma_y}{2}, \qquad R = \tau_{\max} = \sqrt{\left(\frac{\sigma_x - \sigma_y}{2}\right)^2 + \tau_{xy}^2}$$
 
-$$\sigma_{1,2} = \sigma_{\text{avg}} \pm R, \qquad \theta_{p1} = \frac{1}{2}\operatorname{atan2}(2\tau_{xy},\, \sigma_x - \sigma_y)$$
+$$\sigma_{1,2} = \sigma_{\text{avg}} \pm R, \qquad \theta_{p1} = \frac{1}{2}\mathrm{atan2}(2\tau_{xy},\, \sigma_x - \sigma_y)$$
 
 $$\sigma_{x'} = \sigma_{\text{avg}} + \frac{\sigma_x - \sigma_y}{2}\cos(2\theta) + \tau_{xy}\sin(2\theta)$$
 
@@ -41,7 +41,7 @@ $$\tau_{x'y'} = -\frac{\sigma_x - \sigma_y}{2}\sin(2\theta) + \tau_{xy}\cos(2\th
 
 ### Principal Strains & Plane Stress Hooke's Law
 
-$$\varepsilon_{1,2} = \frac{\varepsilon_x + \varepsilon_y}{2} \pm \sqrt{\left(\frac{\varepsilon_x - \varepsilon_y}{2}\right)^2 + \left(\frac{\gamma_{xy}}{2}\right)^2}, \qquad \theta_{p1} = \frac{1}{2}\operatorname{atan2}(\gamma_{xy},\, \varepsilon_x - \varepsilon_y)$$
+$$\varepsilon_{1,2} = \frac{\varepsilon_x + \varepsilon_y}{2} \pm \sqrt{\left(\frac{\varepsilon_x - \varepsilon_y}{2}\right)^2 + \left(\frac{\gamma_{xy}}{2}\right)^2}, \qquad \theta_{p1} = \frac{1}{2}\mathrm{atan2}(\gamma_{xy},\, \varepsilon_x - \varepsilon_y)$$
 
 $$\sigma_1 = \frac{E}{1 - \nu^2}(\varepsilon_1 + \nu\varepsilon_2), \qquad \sigma_2 = \frac{E}{1 - \nu^2}(\varepsilon_2 + \nu\varepsilon_1), \qquad G = \frac{E}{2(1 + \nu)}$$
 
